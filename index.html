@@ -1,1 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScrumReady — PSM I Readiness Simulator</title>
+  <meta name="description" content="Passe no exame PSM I de primeira com o método de prontidão estilo CBR e questões bilíngues baseadas no Scrum Guide 2020." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top Sticky Navigation -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="brand">
+        <span class="brand-badge">SR</span>
+        <span class="brand-name">Scrum<strong>Ready</strong></span>
+        <span class="brand-tag">PSM I</span>
+      </a>
 
+      <div class="navbar-actions">
+        <div class="locale-switcher" role="group" aria-label="Language and Currency Selector">
+          <button type="button" class="locale-btn active" data-lang="pt" id="btn-lang-pt">
+            🇧🇷 PT-BR · R$ 25
+          </button>
+          <button type="button" class="locale-btn" data-lang="en" id="btn-lang-en">
+            🇪🇺 EN · €5
+          </button>
+        </div>
+        <a href="#pricing" class="btn btn-sm btn-primary" data-i18n="nav_cta">Garantir Passe</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section + CBR Readiness Preview -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="pill-badge">
+          <span class="pulse-dot"></span>
+          <span data-i18n="hero_badge">LOTE BETA ABERTO • VAGAS LIMITADAS</span>
+        </div>
+
+        <h1 class="hero-title" data-i18n="hero_title">
+          Passe no PSM I de primeira com precisão cirúrgica — sem cair nas pegadinhas de tradução.
+        </h1>
+
+        <p class="hero-subtitle" data-i18n="hero_subtitle">
+          O único simulador inspirado no método de prontidão do exame teórico holandês (CBR): questões situacionais baseadas 100% no Scrum Guide 2020, diagnóstico por pilar e alternância instantânea para os termos originais em Inglês.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#pricing" class="btn btn-lg btn-primary" id="hero-primary-cta">
+            <span data-i18n="hero_cta_primary">Garantir Passe Beta 30 Dias — R$ 25</span>
+          </a>
+          <a href="#simulator-section" class="btn btn-lg btn-secondary">
+            <span data-i18n="hero_cta_secondary">Testar 10 Questões Grátis</span>
+          </a>
+        </div>
+
+        <p class="hero-footnote" data-i18n="hero_footnote">
+          Pagamento único • Sem renovação automática • Acesso imediato ao banco comentado
+        </p>
+      </div>
+
+      <!-- Interactive CBR Dashboard Preview Card -->
+      <div class="hero-visual">
+        <div class="cbr-card">
+          <div class="cbr-card-header">
+            <div>
+              <span class="cbr-label" data-i18n="preview_label">PAINEL DE PRONTIDÃO (MÉTODO CBR)</span>
+              <h2 class="cbr-title">PSM I — Readiness Score</h2>
+            </div>
+            <span class="status-chip ready" data-i18n="preview_status">PRONTO PARA PROVA</span>
+          </div>
+
+          <div class="cbr-score-row">
+            <div class="cbr-gauge">
+              <span class="cbr-score-value">87%</span>
+              <span class="cbr-score-target" data-i18n="preview_target">Corte oficial: 85%</span>
+            </div>
+            <div class="cbr-kpis">
+              <div class="kpi-box">
+                <span class="kpi-num">38s</span>
+                <span class="kpi-desc" data-i18n="preview_kpi_time">Tempo/questão (Meta: 45s)</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-num">68/80</span>
+                <span class="kpi-desc" data-i18n="preview_kpi_min">Mínimo para aprovação</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cbr-domains">
+            <div class="domain-item">
+              <div class="domain-meta">
+                <span>Understanding & Applying Scrum</span>
+                <strong>91%</strong>
+              </div>
+              <div class="progress-track"><div class="progress-fill aqua" style="width: 91%"></div></div>
+            </div>
+
+            <div class="domain-item">
+              <div class="domain-meta">
+                <span>Developing People & Teams</span>
+                <strong>86%</strong>
+              </div>
+              <div class="progress-track"><div class="progress-fill green" style="width: 86%"></div></div>
+            </div>
+
+            <div class="domain-item">
+              <div class="domain-meta">
+                <span>Managing Products with Agility</span>
+                <strong>84%</strong>
+              </div>
+              <div class="progress-track"><div class="progress-fill gold" style="width: 84%"></div></div>
+            </div>
+
+            <div class="domain-item">
+              <div class="domain-meta">
+                <span>Scaling & Nexus</span>
+                <strong>80%</strong>
+              </div>
+              <div class="progress-track"><div class="progress-fill aqua" style="width: 80%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pain Points Section -->
+  <section class="section section-sand">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow" data-i18n="pain_eyebrow">O PROBLEMA DOS SIMULADOS COMUNS</span>
+        <h2 class="section-title" data-i18n="pain_title">Por que 90% dos simulados gratuitos não preparam você</h2>
+      </div>
+
+      <div class="cards-grid-3">
+        <article class="info-card">
+          <div class="icon-box gold">01</div>
+          <h3 data-i18n="pain_1_title">Open Assessment curto e repetitivo</h3>
+          <p data-i18n="pain_1_desc">
+            Decorar 30 perguntas gratuitas da Scrum.org não prepara você para a pressão de 80 questões situacionais em 60 minutos com nota de corte de 85%.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="icon-box aqua">02</div>
+          <h3 data-i18n="pain_2_title">Mistura de PMBOK com Scrum</h3>
+          <p data-i18n="pain_2_desc">
+            Bancos genéricos cobram termos obsoletos e práticas tradicionais como se fossem regras do Scrum Guide 2020, induzindo você ao erro.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="icon-box green">03</div>
+          <h3 data-i18n="pain_3_title">A armadilha da tradução</h3>
+          <p data-i18n="pain_3_desc">
+            A prova oficial é em inglês. Traduções automáticas distorcem conceitos críticos como Accountability, Increment e Definition of Done.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Free Sample Simulator Section -->
+  <section class="section" id="simulator-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow" data-i18n="sim_eyebrow">TESTE GRÁTIS SEM CADASTRO</span>
+        <h2 class="section-title" data-i18n="sim_title">Experimente o Simulado Oficial agora (10 Questões)</h2>
+        <p class="section-subtitle" data-i18n="sim_subtitle">
+          Responda às questões situacionais abaixo, alterne para o original em inglês quando quiser e veja a autópsia completa de cada alternativa.
+        </p>
+      </div>
+
+      <div class="simulator-shell" id="simulator-app">
+        <!-- Simulator Top Bar -->
+        <div class="sim-topbar">
+          <div class="sim-progress-info">
+            <span class="sim-badge" id="sim-domain-badge">Understanding & Applying Scrum</span>
+            <span class="sim-counter" id="sim-counter">Questão 1 de 10</span>
+          </div>
+          <div class="sim-controls">
+            <button type="button" class="btn-outline-sm" id="btn-toggle-en" title="Alternar idioma da questão">
+              🇬🇧 <span id="toggle-en-label">Ver original em Inglês</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="sim-progress-bar">
+          <div class="sim-progress-fill" id="sim-progress-fill" style="width: 10%"></div>
+        </div>
+
+        <!-- Question Body -->
+        <div class="sim-body" id="sim-question-view">
+          <div class="sim-tags">
+            <span class="tag-pill" id="sim-type-tag">Escolha Única</span>
+            <span class="tag-pill diff" id="sim-diff-tag">Nível: Hard</span>
+          </div>
+
+          <h3 class="sim-question-text" id="sim-question-text">Carregando questões...</h3>
+
+          <!-- English Reference Box (Shown when toggled in PT mode) -->
+          <div class="en-reference-box hidden" id="sim-en-box">
+            <div class="en-ref-header">🇬🇧 Original Scrum.org Terminology (English)</div>
+            <p id="sim-en-question-text"></p>
+          </div>
+
+          <p class="selection-hint hidden" id="sim-selection-hint"></p>
+
+          <div class="options-list" id="sim-options-list"></div>
+
+          <!-- Explanation / Autopsy Box -->
+          <div class="explanation-box hidden" id="sim-explanation-box">
+            <div class="explanation-header" id="sim-explanation-status"></div>
+            <p class="explanation-text" id="sim-explanation-text"></p>
+            <div class="explanation-ref" id="sim-source-ref"></div>
+          </div>
+
+          <!-- Simulator Footer Actions -->
+          <div class="sim-footer">
+            <button type="button" class="btn btn-primary" id="btn-submit-answer" disabled>
+              Confirmar Resposta
+            </button>
+            <button type="button" class="btn btn-primary hidden" id="btn-next-question">
+              Próxima Questão →
+            </button>
+          </div>
+        </div>
+
+        <!-- Final Readiness Report View -->
+        <div class="sim-result-view hidden" id="sim-result-view">
+          <div class="result-header">
+            <span class="eyebrow" data-i18n="res_eyebrow">DIAGNÓSTICO DE PRONTIDÃO</span>
+            <h3 class="result-title" id="res-headline">Você acertou 7 de 10 (70%)</h3>
+            <p class="result-sub" id="res-subtext">
+              A nota de corte oficial da Scrum.org é 85%. Veja abaixo exatamente onde você perdeu pontos:
+            </p>
+          </div>
+
+          <div class="result-metrics-grid">
+            <div class="result-score-card">
+              <span class="big-pct" id="res-score-pct">70%</span>
+              <span class="target-note" data-i18n="res_target_note">Meta Oficial PSM I: 85%</span>
+              <span class="readiness-pill" id="res-readiness-badge">Abaixo do Corte</span>
+            </div>
+
+            <div class="result-domains-card" id="res-domains-breakdown"></div>
+          </div>
+
+          <div class="result-cta-banner">
+            <div class="result-cta-text">
+              <h4 data-i18n="res_cta_title">Pronto para fechar essas lacunas antes de gastar USD 200 na prova?</h4>
+              <p data-i18n="res_cta_desc">
+                Desbloqueie o banco completo comentando alternativa por alternativa, Simulado Real de 80 questões e Treino Rápido focado nos seus erros.
+              </p>
+            </div>
+            <div class="result-cta-buttons">
+              <a href="#pricing" class="btn btn-primary" data-i18n="res_cta_btn">Desbloquear Lote Beta</a>
+              <button type="button" class="btn btn-secondary" id="btn-restart-sim" data-i18n="res_retry_btn">
+                Refazer Teste Grátis
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method Pillars -->
+  <section class="section section-sand">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow" data-i18n="method_eyebrow">MÉTODO DE ESTUDO</span>
+        <h2 class="section-title" data-i18n="method_title">Projetado para você estudar com foco total e zero perda de tempo</h2>
+      </div>
+
+      <div class="cards-grid-3">
+        <article class="info-card">
+          <div class="icon-box aqua">📊</div>
+          <h3 data-i18n="method_1_title">Índice de Prontidão Real</h3>
+          <p data-i18n="method_1_desc">
+            Acompanhe sua consistência nos 4 domínios do exame e saiba o momento exato em que você está pronto para agendar a prova oficial.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="icon-box green">🌐</div>
+          <h3 data-i18n="method_2_title">Modo Bilíngue Inteligente</h3>
+          <p data-i18n="method_2_desc">
+            Estude em português para absorver rápido e clique em "Ver original em Inglês" para dominar o vocabulário exato cobrado pela Scrum.org.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="icon-box gold">🔍</div>
+          <h3 data-i18n="method_3_title">Autópsia das Alternativas</h3>
+          <p data-i18n="method_3_desc">
+            Cada questão explica a regra exata do Scrum Guide 2020 e detalha por que cada alternativa incorreta é uma armadilha.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section (30d / 60d Beta Pass) -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow" data-i18n="price_eyebrow">ACESSO ANTECIPADO • LOTE BETA</span>
+        <h2 class="section-title" data-i18n="price_title">Sem assinatura recorrente. Pague apenas pelo tempo que precisa.</h2>
+        <p class="section-subtitle" data-i18n="price_subtitle">
+          A maioria dos candidatos passa no PSM I entre 2 e 4 semanas. Escolha seu passe único com 50% de desconto de lançamento.
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- 30-Day Pass (Featured) -->
+        <div class="pricing-card featured">
+          <div class="popular-badge" data-i18n="plan_30_badge">MAIS ESCOLHIDO • 50% OFF BETA</div>
+          <h3 class="plan-name" data-i18n="plan_30_name">Passe de Acesso — 30 Dias</h3>
+          <p class="plan-desc" data-i18n="plan_30_desc">Ideal para preparação intensiva e aprovação rápida no PSM I.</p>
+
+          <div class="price-block">
+            <span class="old-price" id="price-30-old">R$ 50</span>
+            <span class="current-price" id="price-30-current">R$ 25</span>
+            <span class="price-period" data-i18n="price_once">pagamento único</span>
+          </div>
+
+          <ul class="feature-list">
+            <li data-i18n="feat_1">✓ Banco completo de questões comentadas (Scrum Guide 2020)</li>
+            <li data-i18n="feat_2">✓ Modo Simulado Real (80 questões / 60 minutos)</li>
+            <li data-i18n="feat_3">✓ Modo Treino Rápido focado nos seus erros</li>
+            <li data-i18n="feat_4">✓ Dashboard de Prontidão estilo CBR por domínio</li>
+            <li data-i18n="feat_5">✓ Alternância instantânea Português ↔ Inglês</li>
+            <li data-i18n="feat_6">✓ Zero cobrança recorrente (expira automaticamente)</li>
+          </ul>
+
+          <button type="button" class="btn btn-lg btn-primary btn-block checkout-trigger" data-plan="pass_30">
+            <span data-i18n="plan_30_cta">Garantir Passe 30 Dias</span>
+          </button>
+        </div>
+
+        <!-- 60-Day Pass -->
+        <div class="pricing-card">
+          <div class="popular-badge secondary" data-i18n="plan_60_badge">RITMO TRANQUILO • 50% OFF BETA</div>
+          <h3 class="plan-name" data-i18n="plan_60_name">Passe de Acesso — 60 Dias</h3>
+          <p class="plan-desc" data-i18n="plan_60_desc">Para quem estuda nos finais de semana e quer margem extra.</p>
+
+          <div class="price-block">
+            <span class="old-price" id="price-60-old">R$ 80</span>
+            <span class="current-price" id="price-60-current">R$ 40</span>
+            <span class="price-period" data-i18n="price_once">pagamento único</span>
+          </div>
+
+          <ul class="feature-list">
+            <li data-i18n="feat_1">✓ Banco completo de questões comentadas (Scrum Guide 2020)</li>
+            <li data-i18n="feat_2">✓ Modo Simulado Real (80 questões / 60 minutos)</li>
+            <li data-i18n="feat_3">✓ Modo Treino Rápido focado nos seus erros</li>
+            <li data-i18n="feat_4">✓ Dashboard de Prontidão estilo CBR por domínio</li>
+            <li data-i18n="feat_5">✓ Alternância instantânea Português ↔ Inglês</li>
+            <li data-i18n="feat_6">✓ Zero cobrança recorrente (expira automaticamente)</li>
+          </ul>
+
+          <button type="button" class="btn btn-lg btn-secondary btn-block checkout-trigger" data-plan="pass_60">
+            <span data-i18n="plan_60_cta">Garantir Passe 60 Dias</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>ScrumReady</strong> — <span data-i18n="footer_disclaimer">Plataforma independente de preparação. Não afiliada à Scrum.org. Baseada no The Scrum Guide™ 2020.</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Beta Reservation / Pre-Checkout Modal (Fallback when Stripe Payment Links are not yet configured) -->
+  <div class="modal-backdrop hidden" id="beta-modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Fechar">×</button>
+      <span class="eyebrow" data-i18n="modal_eyebrow">RESERVA LOTE BETA (50% OFF)</span>
+      <h3 class="modal-title" id="modal-plan-title">Passe de Acesso — 30 Dias (R$ 25)</h3>
+      <p class="modal-desc" data-i18n="modal_desc">
+        Estamos liberando os acessos do Lote Beta em ondas para garantir estabilidade máxima. Informe seu melhor e-mail para receber o link de ativação imediata:
+      </p>
+
+      <form id="beta-lead-form" class="modal-form">
+        <input
+          type="email"
+          id="beta-email-input"
+          required
+          placeholder="seu@email.com"
+          class="modal-input"
+        />
+        <button type="submit" class="btn btn-lg btn-primary btn-block" data-i18n="modal_submit">
+          Reservar Meu Passe com Desconto Beta
+        </button>
+      </form>
+
+      <div class="modal-success hidden" id="modal-success-msg">
+        <strong data-i18n="modal_success_title">✅ Vaga garantida no Lote Beta!</strong>
+        <p data-i18n="modal_success_desc">
+          Registramos seu interesse com o desconto de 50% travado. Enviaremos seu acesso em instantes.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/simulator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
