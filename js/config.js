@@ -10,7 +10,7 @@ const APP_CONFIG = {
   questionsUrl: 'data/psm1/questions.json',
 
   // Opcional: URL de webhook (ex: Formspree / Google Apps Script) para capturar leads do modal Beta
-  leadWebhookUrl: '',
+  leadWebhookUrl: 'https://script.google.com/macros/s/SUA_URL_AQUI/exec',
 
   pricing: {
     pt: {
