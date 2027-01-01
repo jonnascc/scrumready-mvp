@@ -356,16 +356,17 @@ document.addEventListener('DOMContentLoaded', async () => {
     localStorage.setItem('scrumready_beta_leads', JSON.stringify(existingLeads));
 
     if (APP_CONFIG.leadWebhookUrl) {
-      try {
-        await fetch(APP_CONFIG.leadWebhookUrl, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(leadPayload)
-        });
-      } catch (err) {
-        console.warn('Webhook delivery warning:', err);
-      }
-    }
+   try {
+     await fetch(APP_CONFIG.leadWebhookUrl, {
+       method: 'POST',
+       mode: 'no-cors',
+       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+       body: JSON.stringify(leadPayload)
+     });
+   } catch (err) {
+     console.warn('Webhook delivery warning:', err);
+   }
+ }
 
     betaLeadForm.classList.add('hidden');
     modalSuccessMsg.classList.remove('hidden');
