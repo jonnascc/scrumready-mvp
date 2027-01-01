@@ -2,7 +2,7 @@
  * ScrumReady MVP Configuration
  * - Preços Beta (EUR / BRL)
  * - Links de Checkout Stripe (cole suas URLs reais do Stripe Payment Links quando ativar)
- * - Copy bilíngue oficial aprovada
+ * - Copy bilíngue revisada (sem CBR, sem 2020 e sem travessões de IA)
  */
 const APP_CONFIG = {
   sampleSize: 10,
@@ -18,12 +18,12 @@ const APP_CONFIG = {
       pass_30: {
         current: 'R$ 25',
         old: 'R$ 50',
-        stripeUrl: '' // Ex: 'https://buy.stripe.com/...'
+        stripeUrl: ''
       },
       pass_60: {
         current: 'R$ 40',
         old: 'R$ 80',
-        stripeUrl: '' // Ex: 'https://buy.stripe.com/...'
+        stripeUrl: ''
       }
     },
     en: {
@@ -31,12 +31,12 @@ const APP_CONFIG = {
       pass_30: {
         current: '€5',
         old: '€10',
-        stripeUrl: '' // Ex: 'https://buy.stripe.com/...'
+        stripeUrl: ''
       },
       pass_60: {
         current: '€8',
         old: '€16',
-        stripeUrl: '' // Ex: 'https://buy.stripe.com/...'
+        stripeUrl: ''
       }
     }
   },
@@ -45,10 +45,10 @@ const APP_CONFIG = {
     pt: {
       nav_cta: 'Garantir Passe',
       hero_badge: 'LOTE BETA ABERTO • VAGAS LIMITADAS PARA VALIDAR A PLATAFORMA',
-      hero_title: 'Passe no exame PSM I de primeira — saiba seu Índice de Prontidão exato antes do dia da prova.',
+      hero_title: 'Passe no exame PSM I de primeira. Saiba seu Índice de Prontidão exato antes do dia da prova.',
       hero_subtitle:
-        'Treine com questões situacionais baseadas 100% no Scrum Guide 2020, diagnóstico detalhado por domínio e alternância instantânea para os termos originais em Inglês — sem cair nas pegadinhas de tradução.',
-      hero_cta_primary: 'Garantir Passe Beta 30 Dias — R$ 25',
+        'Treine com questões situacionais baseadas 100% no Scrum Guide, diagnóstico detalhado por domínio e alternância instantânea para os termos originais em Inglês, sem cair nas pegadinhas de tradução.',
+      hero_cta_primary: 'Garantir Passe Beta 30 Dias · R$ 25',
       hero_cta_secondary: 'Testar 10 Questões Grátis Agora',
       hero_footnote: 'Pagamento único • Sem renovação automática • Acesso imediato ao banco comentado',
 
@@ -65,7 +65,7 @@ const APP_CONFIG = {
         'Decorar 30 perguntas gratuitas da Scrum.org não prepara você para a pressão de 80 questões situacionais em 60 minutos com nota de corte de 85%.',
       pain_2_title: 'Simulados misturam PMBOK com Scrum',
       pain_2_desc:
-        'Bancos genéricos cobram termos obsoletos e práticas tradicionais como se fossem regras do Scrum Guide 2020, induzindo você ao erro.',
+        'Bancos genéricos cobram termos obsoletos e práticas tradicionais como se fossem regras do Scrum Guide, induzindo você ao erro.',
       pain_3_title: 'A armadilha do idioma na prova',
       pain_3_desc:
         'A prova oficial é em inglês. Traduções automáticas distorcem conceitos críticos como Accountability, Increment e Definition of Done.',
@@ -84,7 +84,7 @@ const APP_CONFIG = {
       next_btn: 'Próxima Questão →',
       finish_btn: 'Ver Meu Índice de Prontidão →',
       correct_banner: '✅ Resposta Correta!',
-      incorrect_banner: '❌ Resposta Incorreta — Veja a regra do Scrum Guide:',
+      incorrect_banner: '❌ Resposta Incorreta: veja a regra do Scrum Guide',
 
       res_eyebrow: 'DIAGNÓSTICO DE PRONTIDÃO',
       res_target_note: 'Meta Oficial PSM I: 85%',
@@ -104,23 +104,23 @@ const APP_CONFIG = {
         'Estude em português e clique em "Ver original em Inglês" em qualquer questão para treinar o vocabulário exato do exame.',
       method_3_title: 'Autópsia das Alternativas',
       method_3_desc:
-        'Não mostramos apenas a resposta certa — explicamos por que cada alternativa errada é uma armadilha.',
+        'Não mostramos apenas a resposta certa: explicamos por que cada alternativa errada é uma armadilha segundo o Scrum Guide.',
 
       price_eyebrow: 'ACESSO ANTECIPADO • LOTE BETA',
       price_title: 'Sem assinatura recorrente. Pague apenas pelo tempo que precisa.',
       price_subtitle:
         'Quem estuda para o PSM I passa entre 2 e 4 semanas. Escolha seu passe único com 50% de desconto de lançamento.',
       plan_30_badge: 'MAIS ESCOLHIDO • 50% OFF BETA',
-      plan_30_name: 'Passe de Acesso — 30 Dias',
+      plan_30_name: 'Passe de Acesso · 30 Dias',
       plan_30_desc: 'Ideal para preparação intensiva e aprovação rápida no PSM I.',
-      plan_30_cta: 'Garantir Passe 30 Dias — R$ 25',
+      plan_30_cta: 'Garantir Passe 30 Dias · R$ 25',
       plan_60_badge: 'RITMO TRANQUILO • 50% OFF BETA',
-      plan_60_name: 'Passe de Acesso — 60 Dias',
+      plan_60_name: 'Passe de Acesso · 60 Dias',
       plan_60_desc: 'Para quem estuda nos finais de semana e quer margem extra.',
-      plan_60_cta: 'Garantir Passe 60 Dias — R$ 40',
+      plan_60_cta: 'Garantir Passe 60 Dias · R$ 40',
       price_once: 'pagamento único',
 
-      feat_1: '✓ Banco completo de questões comentadas (Scrum Guide 2020)',
+      feat_1: '✓ Banco completo de questões comentadas (Scrum Guide oficial)',
       feat_2: '✓ Simulado Real (80 questões / 60 min) + Treino Rápido nos erros',
       feat_3: '✓ Dashboard de Prontidão por domínio do Scrum Guide',
       feat_4: '✓ Alternância instantânea Português ↔ Inglês em todas as questões',
@@ -128,7 +128,7 @@ const APP_CONFIG = {
       feat_6: '✓ Zero renovação automática: você paga uma única vez',
 
       footer_disclaimer:
-        'Plataforma independente de preparação. Não afiliada à Scrum.org. Baseada no The Scrum Guide™ 2020.',
+        'Plataforma independente de preparação. Não afiliada à Scrum.org. Baseada no The Scrum Guide™.',
 
       modal_eyebrow: 'RESERVA LOTE BETA (50% OFF)',
       modal_desc:
@@ -142,10 +142,10 @@ const APP_CONFIG = {
     en: {
       nav_cta: 'Get Beta Pass',
       hero_badge: 'EARLY ACCESS BETA • LIMITED SPOTS AT 50% OFF',
-      hero_title: 'Pass your PSM I exam on the first try — know your exact Readiness Score before exam day.',
+      hero_title: 'Pass your PSM I exam on the first try. Know your exact Readiness Score before exam day.',
       hero_subtitle:
-        'Train with situational questions strictly grounded in the Scrum Guide 2020, domain-by-domain diagnostics, and alternative-by-alternative breakdowns so you never waste $200 on a failed attempt.',
-      hero_cta_primary: 'Get 30-Day Beta Pass — €5',
+        'Practice with situational questions grounded 100% in the Scrum Guide, domain diagnostics, and clear explanations for every answer choice.',
+      hero_cta_primary: 'Get 30-Day Beta Pass · €5',
       hero_cta_secondary: 'Try 10 Free Sample Questions',
       hero_footnote: 'One-time payment • No recurring subscription • Instant access to full bank',
 
@@ -162,7 +162,7 @@ const APP_CONFIG = {
         "Memorizing 30 recurring questions won't carry you through 80 situational questions in 60 minutes with an 85% passing threshold.",
       pain_2_title: 'Outdated question banks cost you $200',
       pain_2_desc:
-        'Many online dumps still test legacy terms and traditional project management anti-patterns that contradict the Scrum Guide 2020.',
+        'Many online dumps still test legacy terms and traditional project management anti-patterns that contradict the Scrum Guide.',
       pain_3_title: 'No diagnostic of your weak domains',
       pain_3_desc:
         'Simply seeing a raw score does not tell you whether you are failing on Artifacts, Accountabilities, or Empiricism.',
@@ -170,7 +170,7 @@ const APP_CONFIG = {
       sim_eyebrow: 'FREE SAMPLE • NO SIGN-UP REQUIRED',
       sim_title: 'Test the Readiness Engine Now (10 Questions)',
       sim_subtitle:
-        'Answer the situational questions below and inspect the alternative-by-alternative Scrum Guide breakdown.',
+        'Answer the situational questions below and inspect the detailed Scrum Guide explanation for every answer choice.',
 
       toggle_en_show: 'Original English Mode',
       toggle_en_hide: 'Original English Active',
@@ -181,7 +181,7 @@ const APP_CONFIG = {
       next_btn: 'Next Question →',
       finish_btn: 'See My Readiness Score →',
       correct_banner: '✅ Correct Answer!',
-      incorrect_banner: '❌ Incorrect — Review the Scrum Guide rule:',
+      incorrect_banner: '❌ Incorrect: review the Scrum Guide rule',
 
       res_eyebrow: 'READINESS DIAGNOSTIC',
       res_target_note: 'Official PSM I Threshold: 85%',
@@ -196,7 +196,7 @@ const APP_CONFIG = {
       method_1_title: 'Readiness Score',
       method_1_desc:
         'Track your pass probability across all official PSM I domains before spending $200 on the exam.',
-      method_2_title: 'Alternative-by-Alternative Breakdown',
+      method_2_title: 'Every Answer Choice Explained',
       method_2_desc:
         'Understand not only why the right answer works, but why every distractor violates the Scrum Guide.',
       method_3_title: 'Exam Mode & Quick Drill',
@@ -210,14 +210,14 @@ const APP_CONFIG = {
       plan_30_badge: 'MOST POPULAR • 50% OFF BETA',
       plan_30_name: '30-Day Full Access Pass',
       plan_30_desc: 'Ideal for focused preparation and passing PSM I on your first attempt.',
-      plan_30_cta: 'Get 30-Day Pass — €5',
+      plan_30_cta: 'Get 30-Day Pass · €5',
       plan_60_badge: 'EXTENDED PACE • 50% OFF BETA',
       plan_60_name: '60-Day Full Access Pass',
       plan_60_desc: 'Best if you study on weekends and want extra buffer time.',
-      plan_60_cta: 'Get 60-Day Pass — €8',
+      plan_60_cta: 'Get 60-Day Pass · €8',
       price_once: 'one-time payment',
 
-      feat_1: '✓ Full access to the curated PSM I question bank (Scrum Guide 2020)',
+      feat_1: '✓ Full access to the curated PSM I question bank (Official Scrum Guide)',
       feat_2: '✓ Full 80-question Timed Exam + Weak-Spot Quick Drills',
       feat_3: '✓ Domain-level Readiness Dashboard',
       feat_4: '✓ Detailed explanations for every correct & wrong option',
@@ -225,7 +225,7 @@ const APP_CONFIG = {
       feat_6: '✓ No recurring billing: one-time pass, zero cancellation hassle',
 
       footer_disclaimer:
-        'Independent exam preparation platform. Not affiliated with Scrum.org. Grounded in The Scrum Guide™ 2020.',
+        'Independent exam preparation platform. Not affiliated with Scrum.org. Grounded in The Scrum Guide™.',
 
       modal_eyebrow: 'BETA PASS RESERVATION (50% OFF)',
       modal_desc:
