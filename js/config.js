@@ -2,7 +2,7 @@
  * ScrumReady MVP Configuration
  * - Preços Beta (EUR / BRL)
  * - Links de Checkout Stripe (cole suas URLs reais do Stripe Payment Links quando ativar)
- * - Copy bilíngue completa (Vicente)
+ * - Copy bilíngue oficial aprovada
  */
 const APP_CONFIG = {
   sampleSize: 10,
@@ -45,14 +45,14 @@ const APP_CONFIG = {
     pt: {
       nav_cta: 'Garantir Passe',
       hero_badge: 'LOTE BETA ABERTO • VAGAS LIMITADAS PARA VALIDAR A PLATAFORMA',
-      hero_title: 'Passe no PSM I de primeira com precisão cirúrgica — sem cair nas pegadinhas de tradução.',
+      hero_title: 'Passe no exame PSM I de primeira — saiba seu Índice de Prontidão exato antes do dia da prova.',
       hero_subtitle:
-        'O único simulador inspirado no método de prontidão do exame teórico holandês (CBR): questões situacionais baseadas 100% no Scrum Guide 2020, diagnóstico por pilar e alternância instantânea para os termos originais em Inglês.',
+        'Treine com questões situacionais baseadas 100% no Scrum Guide 2020, diagnóstico detalhado por domínio e alternância instantânea para os termos originais em Inglês — sem cair nas pegadinhas de tradução.',
       hero_cta_primary: 'Garantir Passe Beta 30 Dias — R$ 25',
       hero_cta_secondary: 'Testar 10 Questões Grátis Agora',
       hero_footnote: 'Pagamento único • Sem renovação automática • Acesso imediato ao banco comentado',
 
-      preview_label: 'PAINEL DE PRONTIDÃO (MÉTODO CBR)',
+      preview_label: 'PAINEL DE PRONTIDÃO • PSM I',
       preview_status: 'PRONTO PARA PROVA',
       preview_target: 'Corte oficial: 85%',
       preview_kpi_time: 'Tempo/questão (Meta: 45s)',
@@ -86,7 +86,7 @@ const APP_CONFIG = {
       correct_banner: '✅ Resposta Correta!',
       incorrect_banner: '❌ Resposta Incorreta — Veja a regra do Scrum Guide:',
 
-      res_eyebrow: 'DIAGNÓSTICO DE PRONTIDÃO (MÉTODO CBR)',
+      res_eyebrow: 'DIAGNÓSTICO DE PRONTIDÃO',
       res_target_note: 'Meta Oficial PSM I: 85%',
       res_cta_title: 'Pronto para fechar essas lacunas antes de gastar USD 200 na prova?',
       res_cta_desc:
@@ -94,7 +94,7 @@ const APP_CONFIG = {
       res_cta_btn: 'Desbloquear Lote Beta (R$ 25)',
       res_retry_btn: 'Refazer Teste Grátis',
 
-      method_eyebrow: 'O MÉTODO DE PRONTIDÃO (ESTILO CBR)',
+      method_eyebrow: 'O MÉTODO DE PRONTIDÃO',
       method_title: 'Projetado para você estudar com foco total e zero perda de tempo',
       method_1_title: 'Índice de Prontidão Real',
       method_1_desc:
@@ -122,7 +122,7 @@ const APP_CONFIG = {
 
       feat_1: '✓ Banco completo de questões comentadas (Scrum Guide 2020)',
       feat_2: '✓ Simulado Real (80 questões / 60 min) + Treino Rápido nos erros',
-      feat_3: '✓ Dashboard de evolução por domínio do Scrum Guide',
+      feat_3: '✓ Dashboard de Prontidão por domínio do Scrum Guide',
       feat_4: '✓ Alternância instantânea Português ↔ Inglês em todas as questões',
       feat_5: '✓ Compatível com celular, tablet e computador',
       feat_6: '✓ Zero renovação automática: você paga uma única vez',
@@ -144,12 +144,12 @@ const APP_CONFIG = {
       hero_badge: 'EARLY ACCESS BETA • LIMITED SPOTS AT 50% OFF',
       hero_title: 'Pass your PSM I exam on the first try — know your exact Readiness Score before exam day.',
       hero_subtitle:
-        'Built on the proven Dutch CBR exam-readiness methodology: situational questions strictly grounded in the Scrum Guide 2020, domain-by-domain diagnostics, and full distractor breakdowns.',
+        'Train with situational questions strictly grounded in the Scrum Guide 2020, domain-by-domain diagnostics, and alternative-by-alternative breakdowns so you never waste $200 on a failed attempt.',
       hero_cta_primary: 'Get 30-Day Beta Pass — €5',
       hero_cta_secondary: 'Try 10 Free Sample Questions',
       hero_footnote: 'One-time payment • No recurring subscription • Instant access to full bank',
 
-      preview_label: 'READINESS DASHBOARD (CBR METHOD)',
+      preview_label: 'READINESS DASHBOARD • PSM I',
       preview_status: 'EXAM READY',
       preview_target: 'Passing threshold: 85%',
       preview_kpi_time: 'Pace/question (Target: 45s)',
@@ -183,7 +183,7 @@ const APP_CONFIG = {
       correct_banner: '✅ Correct Answer!',
       incorrect_banner: '❌ Incorrect — Review the Scrum Guide rule:',
 
-      res_eyebrow: 'CBR-STYLE READINESS DIAGNOSTIC',
+      res_eyebrow: 'READINESS DIAGNOSTIC',
       res_target_note: 'Official PSM I Threshold: 85%',
       res_cta_title: 'Ready to close these gaps before booking your $200 exam attempt?',
       res_cta_desc:
@@ -191,7 +191,7 @@ const APP_CONFIG = {
       res_cta_btn: 'Unlock Beta Pass (€5)',
       res_retry_btn: 'Retake Free Sample',
 
-      method_eyebrow: 'THE CBR-STYLE READINESS ENGINE',
+      method_eyebrow: 'THE READINESS ENGINE',
       method_title: 'Engineered for high-retention exam preparation',
       method_1_title: 'Readiness Score',
       method_1_desc:
