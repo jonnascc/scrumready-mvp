@@ -1,1 +1,547 @@
-
+[
+  {
+    "id": "psm1-001",
+    "certification": "psm1",
+    "domain": "understanding_and_applying_scrum",
+    "subtopic": "Sprint Review",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "required_selections": 1,
+    "question_en": "During a Sprint Review, key stakeholders notice that market conditions have shifted and request significant changes to upcoming features. What is the most appropriate outcome of this discussion according to the Scrum Guide?",
+    "question_pt": "Durante uma Revisão da Sprint (Sprint Review), os principais stakeholders percebem que as condições de mercado mudaram e solicitam alterações significativas nas próximas funcionalidades. Qual é o resultado mais adequado dessa discussão de acordo com o Scrum Guide?",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "The Scrum Team and stakeholders collaborate on what to do next, and the Product Backlog may be adjusted to meet new opportunities.",
+        "text_pt": "O Time Scrum (Scrum Team) e os stakeholders colaboram sobre o que fazer a seguir, e o Product Backlog pode ser ajustado para atender a novas oportunidades."
+      },
+      {
+        "id": "B",
+        "text_en": "The Scrum Master logs a formal change request and schedules an approval meeting with the Change Control Board.",
+        "text_pt": "O Scrum Master registra uma solicitação formal de mudança e agenda uma reunião de aprovação com o comitê de controle de mudanças."
+      },
+      {
+        "id": "C",
+        "text_en": "Stakeholders must wait until the next Sprint Planning to propose changes so the current Sprint Review stays focused strictly on demonstrating completed work.",
+        "text_pt": "Os stakeholders devem aguardar até o próximo Planejamento da Sprint (Sprint Planning) para propor mudanças, mantendo a Sprint Review focada apenas na demonstração do trabalho concluído."
+      },
+      {
+        "id": "D",
+        "text_en": "The Product Owner immediately adds the requested items to the next Sprint Backlog to guarantee rapid delivery.",
+        "text_pt": "O Product Owner adiciona imediatamente os itens solicitados ao próximo Sprint Backlog para garantir uma entrega rápida."
+      }
+    ],
+    "correct_options": ["A"],
+    "explanation_en": "Correct: A. According to the Scrum Guide 2020, the Sprint Review is a working session where the Scrum Team and stakeholders inspect the outcome of the Sprint and collaborate on what to do next, and the Product Backlog may also be adjusted to meet new opportunities. Why others are wrong: B is incorrect because Scrum has no Change Control Board or formal change request process. C is incorrect because the Sprint Review is not merely a status demo; adapting the Product Backlog with stakeholders is a core purpose of the event. D is incorrect because the Product Owner manages the Product Backlog, whereas only the Developers select items for the Sprint Backlog during Sprint Planning.",
+    "explanation_pt": "Correta: A. De acordo com o Scrum Guide 2020, a Sprint Review é uma sessão de trabalho na qual o Time Scrum e os stakeholders inspecionam o resultado da Sprint e colaboram sobre o que fazer a seguir, podendo ajustar o Product Backlog para atender a novas oportunidades. Por que as outras estão erradas: B está incorreta porque o Scrum não possui comitê de controle de mudanças. C está incorreta porque a Sprint Review não é apenas uma demonstração passiva; adaptar o Product Backlog com os stakeholders faz parte do propósito do evento. D está incorreta porque o Product Owner gerencia o Product Backlog, enquanto apenas os Developers selecionam itens para o Sprint Backlog durante o Sprint Planning.",
+    "source_ref": "Scrum Guide 2020 - Sprint Review"
+  },
+  {
+    "id": "psm1-002",
+    "certification": "psm1",
+    "domain": "understanding_and_applying_scrum",
+    "subtopic": "Product Owner Accountability",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "required_selections": 1,
+    "question_en": "A Product Owner is overloaded with market research and asks the Developers to write Product Backlog items and order them based on technical dependencies. Who remains accountable for effective Product Backlog management?",
+    "question_pt": "Um Product Owner está sobrecarregado com pesquisas de mercado e pede aos Developers que escrevam itens do Product Backlog e os ordenem com base em dependências técnicas. Quem permanece com a responsabilização (Accountability) pelo gerenciamento eficaz do Product Backlog?",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "The Developers, because they accepted the delegated task and understand the technical dependencies.",
+        "text_pt": "Os Developers, porque aceitaram a tarefa delegada e compreendem as dependências técnicas."
+      },
+      {
+        "id": "B",
+        "text_en": "The Product Owner, because even when delegating work to others, the Product Owner remains accountable.",
+        "text_pt": "O Product Owner, porque mesmo ao delegar trabalho para outras pessoas, o Product Owner permanece com a responsabilização (Accountability)."
+      },
+      {
+        "id": "C",
+        "text_en": "The Scrum Master, who must take over Product Backlog ordering whenever the Product Owner is unavailable.",
+        "text_pt": "O Scrum Master, que deve assumir a ordenação do Product Backlog sempre que o Product Owner estiver indisponível."
+      },
+      {
+        "id": "D",
+        "text_en": "The entire Scrum Team equally, because Scrum eliminates individual accountabilities.",
+        "text_pt": "Todo o Time Scrum (Scrum Team) igualmente, porque o Scrum elimina responsabilizações individuais."
+      }
+    ],
+    "correct_options": ["B"],
+    "explanation_en": "Correct: B. The Scrum Guide 2020 explicitly states that the Product Owner may do the work of Product Backlog management or may delegate the responsibility to others; regardless, the Product Owner remains accountable. Why others are wrong: A is incorrect because delegating execution does not transfer accountability. C is incorrect because the Scrum Master coaches the Product Owner on backlog management techniques rather than taking over the accountability. D is incorrect because while the Scrum Team is collectively accountable for creating a valuable Increment every Sprint, specific accountabilities (PO, SM, Developers) remain distinct.",
+    "explanation_pt": "Correta: B. O Scrum Guide 2020 afirma explicitamente que o Product Owner pode realizar o trabalho de gerenciamento do Product Backlog ou delegar essa responsabilidade a outros; independentemente disso, o Product Owner permanece com a responsabilização (Accountability). Por que as outras estão erradas: A está incorreta porque delegar a execução não transfere a responsabilização. C está incorreta porque o Scrum Master apoia o Product Owner com técnicas de gerenciamento, sem assumir seu papel. D está incorreta porque, embora o Time Scrum seja coletivamente responsável por entregar um Incremento valioso a cada Sprint, as responsabilizações específicas (PO, SM e Developers) permanecem distintas.",
+    "source_ref": "Scrum Guide 2020 - Product Owner"
+  },
+  {
+    "id": "psm1-003",
+    "certification": "psm1",
+    "domain": "understanding_and_applying_scrum",
+    "subtopic": "The Sprint",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "required_selections": 1,
+    "question_en": "Halfway through a Sprint, a new regulatory law makes the current Sprint Goal completely irrelevant. Who has the authority to cancel the Sprint?",
+    "question_pt": "Na metade de uma Sprint, uma nova lei regulatória torna a Meta da Sprint (Sprint Goal) atual completamente irrelevante. Quem tem autoridade para cancelar a Sprint?",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "The Scrum Master, to protect the Developers from wasting effort.",
+        "text_pt": "O Scrum Master, para proteger os Developers de desperdiçarem esforços."
+      },
+      {
+        "id": "B",
+        "text_en": "The Product Owner, because only the Product Owner has the authority to cancel a Sprint.",
+        "text_pt": "O Product Owner, porque apenas o Product Owner tem autoridade para cancelar uma Sprint."
+      },
+      {
+        "id": "C",
+        "text_en": "The Developers, since they own the Sprint Backlog and forecast.",
+        "text_pt": "Os Developers, já que são donos do Sprint Backlog e da previsão de entrega."
+      },
+      {
+        "id": "D",
+        "text_en": "The Scrum Team by majority vote.",
+        "text_pt": "O Time Scrum (Scrum Team) por votação da maioria."
+      }
+    ],
+    "correct_options": ["B"],
+    "explanation_en": "Correct: B. According to the Scrum Guide 2020, a Sprint could be cancelled if the Sprint Goal becomes obsolete, and only the Product Owner has the authority to cancel the Sprint. Why others are wrong: A, C, and D are incorrect because neither the Scrum Master, the Developers, nor a team vote can cancel a Sprint—that authority belongs exclusively to the Product Owner.",
+    "explanation_pt": "Correta: B. De acordo com o Scrum Guide 2020, uma Sprint pode ser cancelada se a Meta da Sprint (Sprint Goal) se tornar obsoleta, e apenas o Product Owner tem autoridade para cancelar a Sprint. Por que as outras estão erradas: A, C e D estão incorretas porque nem o Scrum Master, nem os Developers, nem uma votação do time podem cancelar uma Sprint — essa autoridade pertence exclusivamente ao Product Owner.",
+    "source_ref": "Scrum Guide 2020 - The Sprint"
+  },
+  {
+    "id": "psm1-004",
+    "certification": "psm1",
+    "domain": "understanding_and_applying_scrum",
+    "subtopic": "Definition of Done",
+    "difficulty": "hard",
+    "type": "multiple_choice",
+    "required_selections": 2,
+    "question_en": "At the end of a Sprint, a Product Backlog item has all code written, but automated security tests required by the Definition of Done were not completed. What are two valid consequences according to the Scrum Guide? (Choose two.)",
+    "question_pt": "Ao final de uma Sprint, um item do Product Backlog teve todo o código escrito, mas os testes automatizados de segurança exigidos pela Definição de Pronto (Definition of Done) não foram concluídos. Quais são duas consequências válidas de acordo com o Scrum Guide? (Escolha duas.)",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "The item cannot be released or even presented at the Sprint Review.",
+        "text_pt": "O item não pode ser liberado (released) nem mesmo apresentado na Revisão da Sprint (Sprint Review)."
+      },
+      {
+        "id": "B",
+        "text_en": "The item returns to the Product Backlog for future consideration.",
+        "text_pt": "O item retorna ao Product Backlog para consideração futura."
+      },
+      {
+        "id": "C",
+        "text_en": "The item is demonstrated at the Sprint Review with a disclaimer, and the Developers receive partial Velocity credit.",
+        "text_pt": "O item é demonstrado na Sprint Review com uma ressalva, e os Developers recebem crédito parcial de Velocidade (Velocity)."
+      },
+      {
+        "id": "D",
+        "text_en": "The Sprint is extended by two days so the Developers can finish the security tests.",
+        "text_pt": "A Sprint é estendida por dois dias para que os Developers possam concluir os testes de segurança."
+      }
+    ],
+    "correct_options": ["A", "B"],
+    "explanation_en": "Correct: A and B. The Scrum Guide 2020 states that if a Product Backlog item does not meet the Definition of Done, it cannot be released or even presented at the Sprint Review; instead, it returns to the Product Backlog for future consideration. Why others are wrong: C is incorrect because undone work is never presented as an Increment at the Sprint Review, and Velocity is not a Scrum Guide rule. D is incorrect because Sprints are fixed-length events and are never extended.",
+    "explanation_pt": "Corretas: A e B. O Scrum Guide 2020 determina que, se um item do Product Backlog não atender à Definição de Pronto (Definition of Done), ele não pode ser liberado nem mesmo apresentado na Sprint Review; em vez disso, retorna ao Product Backlog para consideração futura. Por que as outras estão erradas: C está incorreta porque trabalho não pronto nunca é apresentado como Incremento na Sprint Review, e Velocity não é uma regra do Scrum Guide. D está incorreta porque as Sprints têm duração fixa e nunca são estendidas.",
+    "source_ref": "Scrum Guide 2020 - Commitment: Definition of Done"
+  },
+  {
+    "id": "psm1-005",
+    "certification": "psm1",
+    "domain": "understanding_and_applying_scrum",
+    "subtopic": "Daily Scrum",
+    "difficulty": "medium",
+    "type": "true_false",
+    "required_selections": 1,
+    "question_en": "True or False: The Scrum Master must facilitate every Daily Scrum to ensure each Developer answers the three mandatory status questions.",
+    "question_pt": "Verdadeiro ou Falso: O Scrum Master deve facilitar todas as Reuniões Diárias (Daily Scrum) para garantir que cada Developer responda às três perguntas obrigatórias de status.",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "True",
+        "text_pt": "Verdadeiro"
+      },
+      {
+        "id": "B",
+        "text_en": "False",
+        "text_pt": "Falso"
+      }
+    ],
+    "correct_options": ["B"],
+    "explanation_en": "Correct: B (False). According to the Scrum Guide 2020, the Daily Scrum is an event for the Developers—the Scrum Master does not have to attend (only ensures it takes place if needed). Furthermore, the Developers can select whatever structure and techniques they want, as long as the Daily Scrum focuses on progress toward the Sprint Goal; the three questions are not mandatory.",
+    "explanation_pt": "Correta: B (Falso). De acordo com o Scrum Guide 2020, a Daily Scrum é um evento dos Developers — o Scrum Master não precisa participar (apenas garante que ocorra, se necessário). Além disso, os Developers podem escolher qualquer estrutura e técnica que desejarem, desde que o foco seja o progresso em direção à Meta da Sprint (Sprint Goal); as três perguntas não são obrigatórias.",
+    "source_ref": "Scrum Guide 2020 - Daily Scrum"
+  },
+  {
+    "id": "psm1-006",
+    "certification": "psm1",
+    "domain": "understanding_and_applying_scrum",
+    "subtopic": "Sprint Planning",
+    "difficulty": "hard",
+    "type": "multiple_choice",
+    "required_selections": 3,
+    "question_en": "According to the Scrum Guide 2020, which three topics are addressed during Sprint Planning? (Choose three.)",
+    "question_pt": "De acordo com o Scrum Guide 2020, quais três tópicos são abordados durante o Planejamento da Sprint (Sprint Planning)? (Escolha três.)",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Why is this Sprint valuable?",
+        "text_pt": "Por que esta Sprint é valiosa?"
+      },
+      {
+        "id": "B",
+        "text_en": "What can be Done this Sprint?",
+        "text_pt": "O que pode ser concluído (Done) nesta Sprint?"
+      },
+      {
+        "id": "C",
+        "text_en": "How will the chosen work get done?",
+        "text_pt": "Como o trabalho escolhido será realizado?"
+      },
+      {
+        "id": "D",
+        "text_en": "How many Story Points will each Developer commit to delivering individually?",
+        "text_pt": "Com quantos Story Points cada Developer se comprometerá a entregar individualmente?"
+      },
+      {
+        "id": "E",
+        "text_en": "Which process improvements from the last Sprint will be enforced by management?",
+        "text_pt": "Quais melhorias de processo da última Sprint serão impostas pela gerência?"
+      }
+    ],
+    "correct_options": ["A", "B", "C"],
+    "explanation_en": "Correct: A, B, and C. The Scrum Guide 2020 structures Sprint Planning around three exact topics: Topic One (Why is this Sprint valuable?), Topic Two (What can be Done this Sprint?), and Topic Three (How will the chosen work get done?). Why others are wrong: D is incorrect because Story Points are not part of Scrum and Developers work collaboratively rather than making individual commitments. E is incorrect because process improvements are identified by the Scrum Team during the Sprint Retrospective, not enforced by management.",
+    "explanation_pt": "Corretas: A, B e C. O Scrum Guide 2020 estrutura o Planejamento da Sprint (Sprint Planning) em torno de três tópicos exatos: Tópico Um (Por que esta Sprint é valiosa?), Tópico Dois (O que pode ser concluído nesta Sprint?) e Tópico Três (Como o trabalho escolhido será realizado?). Por que as outras estão erradas: D está incorreta porque Story Points não fazem parte do Scrum e os Developers atuam de forma colaborativa, sem compromissos individuais. E está incorreta porque melhorias de processo são identificadas pelo próprio Time Scrum na Sprint Retrospective.",
+    "source_ref": "Scrum Guide 2020 - Sprint Planning"
+  },
+  {
+    "id": "psm1-007",
+    "certification": "psm1",
+    "domain": "understanding_and_applying_scrum",
+    "subtopic": "Artifacts and Commitments",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "required_selections": 1,
+    "question_en": "Which combination accurately pairs each Scrum Artifact with its official Commitment in the Scrum Guide 2020?",
+    "question_pt": "Qual combinação associa corretamente cada Artefato Scrum (Scrum Artifact) ao seu respectivo Compromisso (Commitment) oficial no Scrum Guide 2020?",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Product Backlog -> Product Goal; Sprint Backlog -> Sprint Goal; Increment -> Definition of Done.",
+        "text_pt": "Product Backlog -> Meta do Produto (Product Goal); Sprint Backlog -> Meta da Sprint (Sprint Goal); Incremento (Increment) -> Definição de Pronto (Definition of Done)."
+      },
+      {
+        "id": "B",
+        "text_en": "Product Backlog -> Product Vision; Sprint Backlog -> Burndown Chart; Increment -> Release Plan.",
+        "text_pt": "Product Backlog -> Visão do Produto; Sprint Backlog -> Gráfico de Burndown; Incremento (Increment) -> Plano de Liberação."
+      },
+      {
+        "id": "C",
+        "text_en": "Product Backlog -> Definition of Ready; Sprint Backlog -> Sprint Goal; Increment -> Acceptance Criteria.",
+        "text_pt": "Product Backlog -> Definição de Preparado (Definition of Ready); Sprint Backlog -> Meta da Sprint (Sprint Goal); Incremento (Increment) -> Critérios de Aceite."
+      },
+      {
+        "id": "D",
+        "text_en": "Product Backlog -> Product Goal; Sprint Backlog -> Velocity Target; Increment -> Definition of Done.",
+        "text_pt": "Product Backlog -> Meta do Produto (Product Goal); Sprint Backlog -> Meta de Velocidade; Incremento (Increment) -> Definição de Pronto (Definition of Done)."
+      }
+    ],
+    "correct_options": ["A"],
+    "explanation_en": "Correct: A. The Scrum Guide 2020 defines three artifacts and one commitment for each: Product Backlog (Product Goal), Sprint Backlog (Sprint Goal), and Increment (Definition of Done). Why others are wrong: B, C, and D mix complementary practices (Burndown Chart, Definition of Ready, Acceptance Criteria, Velocity) that are not official Scrum commitments.",
+    "explanation_pt": "Correta: A. O Scrum Guide 2020 define três artefatos e um compromisso para cada um: Product Backlog (Product Goal), Sprint Backlog (Sprint Goal) e Increment (Definition of Done). Por que as outras estão erradas: B, C e D misturam práticas complementares (Burndown Chart, Definition of Ready, Critérios de Aceite, Velocity) que não são compromissos oficiais do Scrum.",
+    "source_ref": "Scrum Guide 2020 - Scrum Artifacts"
+  },
+  {
+    "id": "psm1-008",
+    "certification": "psm1",
+    "domain": "understanding_and_applying_scrum",
+    "subtopic": "Sprint Backlog",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "required_selections": 1,
+    "question_en": "Mid-Sprint, the Developers discover that delivering the Sprint Goal requires more technical work than initially planned, making it impossible to finish all selected Product Backlog items. What should happen?",
+    "question_pt": "No meio da Sprint, os Developers descobrem que entregar a Meta da Sprint (Sprint Goal) exige mais trabalho técnico do que o planejado inicialmente, tornando impossível concluir todos os itens do Product Backlog selecionados. O que deve acontecer?",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "The Developers collaborate with the Product Owner to negotiate the scope of the Sprint Backlog within the Sprint without affecting the Sprint Goal.",
+        "text_pt": "Os Developers colaboram com o Product Owner para negociar o escopo do Sprint Backlog dentro da Sprint sem afetar a Meta da Sprint (Sprint Goal)."
+      },
+      {
+        "id": "B",
+        "text_en": "The Product Owner lowers the Definition of Done standards so all items can be marked Done.",
+        "text_pt": "O Product Owner reduz os padrões da Definição de Pronto (Definition of Done) para que todos os itens possam ser marcados como concluídos."
+      },
+      {
+        "id": "C",
+        "text_en": "The Scrum Master changes the Sprint Goal to match whatever items the Developers can finish.",
+        "text_pt": "O Scrum Master altera a Meta da Sprint (Sprint Goal) para corresponder aos itens que os Developers conseguirem terminar."
+      },
+      {
+        "id": "D",
+        "text_en": "The Sprint must be cancelled immediately because the initial forecast was inaccurate.",
+        "text_pt": "A Sprint deve ser cancelada imediatamente porque a previsão inicial estava imprecisa."
+      }
+    ],
+    "correct_options": ["A"],
+    "explanation_en": "Correct: A. According to the Scrum Guide 2020, during the Sprint, no changes are made that would endanger the Sprint Goal, quality does not decrease, and scope may be clarified and renegotiated with the Product Owner as more is learned. Why others are wrong: B is incorrect because quality standards (Definition of Done) never decrease during a Sprint. C is incorrect because the Sprint Goal is fixed for the Sprint and the Scrum Master does not alter it. D is incorrect because Sprints are only cancelled if the Sprint Goal becomes obsolete, not when scope needs adjustment.",
+    "explanation_pt": "Correta: A. De acordo com o Scrum Guide 2020, durante a Sprint não são feitas mudanças que coloquem em risco a Meta da Sprint (Sprint Goal), a qualidade não diminui e o escopo pode ser esclarecido e renegociado com o Product Owner à medida que mais se aprende. Por que as outras estão erradas: B está incorreta porque os padrões de qualidade (Definition of Done) nunca são reduzidos. C está incorreta porque a Sprint Goal não é alterada durante a Sprint. D está incorreta porque Sprints só são canceladas se a Sprint Goal se tornar obsoleta.",
+    "source_ref": "Scrum Guide 2020 - The Sprint"
+  },
+  {
+    "id": "psm1-009",
+    "certification": "psm1",
+    "domain": "understanding_and_applying_scrum",
+    "subtopic": "Empiricism",
+    "difficulty": "medium",
+    "type": "multiple_choice",
+    "required_selections": 3,
+    "question_en": "Scrum is founded on empiricism and lean thinking. Which three pillars uphold every implementation of empirical process control in Scrum? (Choose three.)",
+    "question_pt": "O Scrum é fundamentado no empirismo (Empiricism) e no pensamento enxuto (Lean Thinking). Quais três pilares sustentam toda implementação do controle de processo empírico no Scrum? (Escolha três.)",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Transparency",
+        "text_pt": "Transparência (Transparency)"
+      },
+      {
+        "id": "B",
+        "text_en": "Inspection",
+        "text_pt": "Inspeção (Inspection)"
+      },
+      {
+        "id": "C",
+        "text_en": "Adaptation",
+        "text_pt": "Adaptação (Adaptation)"
+      },
+      {
+        "id": "D",
+        "text_en": "Predictability",
+        "text_pt": "Previsibilidade (Predictability)"
+      },
+      {
+        "id": "E",
+        "text_en": "Commitment",
+        "text_pt": "Comprometimento (Commitment)"
+      }
+    ],
+    "correct_options": ["A", "B", "C"],
+    "explanation_en": "Correct: A, B, and C. The Scrum Guide 2020 states that empirical process control is upheld by three pillars: Transparency, Inspection, and Adaptation. Why others are wrong: D is incorrect because predictability is an outcome of empiricism, not one of the three pillars. E is incorrect because Commitment is one of the five Scrum Values (alongside Courage, Focus, Openness, and Respect), not an empirical pillar.",
+    "explanation_pt": "Corretas: A, B e C. O Scrum Guide 2020 afirma que o controle de processo empírico é sustentado por três pilares: Transparência (Transparency), Inspeção (Inspection) e Adaptação (Adaptation). Por que as outras estão erradas: D está incorreta porque previsibilidade é um benefício do empirismo, não um dos três pilares. E está incorreta porque Comprometimento (Commitment) é um dos cinco Valores do Scrum, não um pilar empírico.",
+    "source_ref": "Scrum Guide 2020 - Scrum Theory"
+  },
+  {
+    "id": "psm1-010",
+    "certification": "psm1",
+    "domain": "developing_people_and_teams",
+    "subtopic": "Self-Managing Teams",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "required_selections": 1,
+    "question_en": "An enterprise architect outside the Scrum Team sends a detailed task breakdown to the Developers, instructing each person on which technical component they must build during the Sprint. How should the Scrum Master handle this situation?",
+    "question_pt": "Um arquiteto corporativo externo ao Time Scrum (Scrum Team) envia uma divisão detalhada de tarefas aos Developers, instruindo cada pessoa sobre qual componente técnico deve construir durante a Sprint. Como o Scrum Master deve lidar com essa situação?",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Coach the architect and the organization that Scrum Teams are self-managing, meaning the Developers internally decide who does what, when, and how.",
+        "text_pt": "Orientar (coach) o arquiteto e a organização de que Times Scrum são autogerenciáveis (self-managing), o que significa que os Developers decidem internamente quem faz o quê, quando e como."
+      },
+      {
+        "id": "B",
+        "text_en": "Ask the Product Owner to approve the architect's task assignments before adding them to the Sprint Backlog.",
+        "text_pt": "Pedir ao Product Owner que aprove as atribuições de tarefas do arquiteto antes de adicioná-las ao Sprint Backlog."
+      },
+      {
+        "id": "C",
+        "text_en": "Accept the task breakdown so the Developers save time during Sprint Planning.",
+        "text_pt": "Aceitar a divisão de tarefas para que os Developers economizem tempo durante o Planejamento da Sprint (Sprint Planning)."
+      },
+      {
+        "id": "D",
+        "text_en": "Have the senior-most Developer redistribute the architect's tasks among the junior Developers.",
+        "text_pt": "Fazer com que o Developer mais sênior redistribua as tarefas do arquiteto entre os Developers júnior."
+      }
+    ],
+    "correct_options": ["A"],
+    "explanation_en": "Correct: A. According to the Scrum Guide 2020, Scrum Teams are self-managing, meaning they internally decide who does what, when, and how. The Scrum Master serves the organization by leading, training, and coaching it in its Scrum adoption. Why others are wrong: B is incorrect because the Product Owner orders the Product Backlog by value, not technical task assignments. C and D are incorrect because external task assignment undermines self-management and creates internal hierarchies.",
+    "explanation_pt": "Correta: A. De acordo com o Scrum Guide 2020, Times Scrum são autogerenciáveis (self-managing), o que significa que decidem internamente quem faz o quê, quando e como. O Scrum Master serve à organização liderando, treinando e orientando-a na adoção do Scrum. Por que as outras estão erradas: B está incorreta porque o Product Owner ordena o Product Backlog por valor, sem distribuir tarefas técnicas. C e D estão incorretas porque a atribuição externa de tarefas viola o autogerenciamento e cria hierarquias internas.",
+    "source_ref": "Scrum Guide 2020 - Scrum Team & Scrum Master"
+  },
+  {
+    "id": "psm1-011",
+    "certification": "psm1",
+    "domain": "developing_people_and_teams",
+    "subtopic": "Scrum Team Structure",
+    "difficulty": "medium",
+    "type": "true_false",
+    "required_selections": 1,
+    "question_en": "True or False: When a Scrum Team grows to 16 people, the recommended Scrum practice is to split the Developers into specialized front-end and back-end sub-teams within the same Scrum Team.",
+    "question_pt": "Verdadeiro ou Falso: Quando um Time Scrum (Scrum Team) cresce para 16 pessoas, a prática recomendada pelo Scrum é dividir os Developers em subtimes especializados de front-end e back-end dentro do mesmo Time Scrum.",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "True",
+        "text_pt": "Verdadeiro"
+      },
+      {
+        "id": "B",
+        "text_en": "False",
+        "text_pt": "Falso"
+      }
+    ],
+    "correct_options": ["B"],
+    "explanation_en": "Correct: B (False). The Scrum Guide 2020 states that within a Scrum Team, there are no sub-teams or hierarchies, and Scrum Teams are cross-functional and typically 10 or fewer people. If Scrum Teams become too large, they should consider reorganizing into multiple cohesive Scrum Teams, each focused on the same product.",
+    "explanation_pt": "Correta: B (Falso). O Scrum Guide 2020 estabelece que, dentro de um Time Scrum, não existem subtimes ou hierarquias, e que os Times Scrum são multifuncionais (cross-functional) e normalmente têm 10 ou menos pessoas. Se ficarem muito grandes, devem considerar se reorganizar em múltiplos Times Scrum coesos, cada um focado no mesmo produto.",
+    "source_ref": "Scrum Guide 2020 - Scrum Team"
+  },
+  {
+    "id": "psm1-012",
+    "certification": "psm1",
+    "domain": "developing_people_and_teams",
+    "subtopic": "Scrum Master Service to Product Owner",
+    "difficulty": "hard",
+    "type": "multiple_choice",
+    "required_selections": 2,
+    "question_en": "According to the Scrum Guide 2020, which two services does the Scrum Master provide to the Product Owner? (Choose two.)",
+    "question_pt": "De acordo com o Scrum Guide 2020, quais dois serviços o Scrum Master fornece ao Product Owner? (Escolha dois.)",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Helping find techniques for effective Product Goal definition and Product Backlog management.",
+        "text_pt": "Ajudar a encontrar técnicas para a definição eficaz da Meta do Produto (Product Goal) e gerenciamento do Product Backlog."
+      },
+      {
+        "id": "B",
+        "text_en": "Facilitating stakeholder collaboration as requested or needed.",
+        "text_pt": "Facilitar a colaboração dos stakeholders conforme solicitado ou necessário."
+      },
+      {
+        "id": "C",
+        "text_en": "Prioritizing the Product Backlog based on ROI when stakeholders disagree.",
+        "text_pt": "Priorizar o Product Backlog com base no ROI quando os stakeholders discordam."
+      },
+      {
+        "id": "D",
+        "text_en": "Approving Sprint Deliverables on behalf of the Product Owner during the Sprint Review.",
+        "text_pt": "Aprovar as entregas da Sprint em nome do Product Owner durante a Revisão da Sprint (Sprint Review)."
+      }
+    ],
+    "correct_options": ["A", "B"],
+    "explanation_en": "Correct: A and B. The Scrum Guide 2020 lists specific ways the Scrum Master serves the Product Owner, including helping find techniques for effective Product Goal definition and Product Backlog management, and facilitating stakeholder collaboration as requested or needed. Why others are wrong: C is incorrect because ordering the Product Backlog is the sole accountability of the Product Owner. D is incorrect because there is no formal 'approval' gate by the Scrum Master in Scrum.",
+    "explanation_pt": "Corretas: A e B. O Scrum Guide 2020 lista formas específicas pelas quais o Scrum Master serve ao Product Owner, incluindo ajudar a encontrar técnicas para a definição eficaz do Product Goal e gerenciamento do Product Backlog, além de facilitar a colaboração dos stakeholders conforme solicitado ou necessário. Por que as outras estão erradas: C está incorreta porque ordenar o Product Backlog é responsabilização exclusiva do Product Owner. D está incorreta porque o Scrum Master não aprova entregas.",
+    "source_ref": "Scrum Guide 2020 - Scrum Master"
+  },
+  {
+    "id": "psm1-013",
+    "certification": "psm1",
+    "domain": "managing_products_with_agility",
+    "subtopic": "Product Goal",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "required_selections": 1,
+    "question_en": "A Scrum Team is developing a digital platform and stakeholders want the team to pursue three distinct Product Goals simultaneously to show progress across multiple business units. What does the Scrum Guide state regarding multiple Product Goals?",
+    "question_pt": "Um Time Scrum (Scrum Team) está desenvolvendo uma plataforma digital e os stakeholders querem que o time persiga três Metas do Produto (Product Goals) distintas simultaneamente para mostrar progresso em várias unidades de negócio. O que o Scrum Guide estabelece sobre múltiplas Metas do Produto?",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "The Product Goal is the long-term objective for the Scrum Team; they must fulfill (or abandon) one objective before taking on the next.",
+        "text_pt": "A Meta do Produto (Product Goal) é o objetivo de longo prazo do Time Scrum; eles devem cumprir (ou abandonar) um objetivo antes de assumir o próximo."
+      },
+      {
+        "id": "B",
+        "text_en": "A Scrum Team can hold up to three active Product Goals as long as each Sprint focuses on only one of them.",
+        "text_pt": "Um Time Scrum pode manter até três Metas do Produto ativas, desde que cada Sprint foque em apenas uma delas."
+      },
+      {
+        "id": "C",
+        "text_en": "Each Developer can own a separate Product Goal to maximize parallel delivery.",
+        "text_pt": "Cada Developer pode ser responsável por uma Meta do Produto separada para maximizar entregas paralelas."
+      },
+      {
+        "id": "D",
+        "text_en": "The Scrum Master decides how many Product Goals are sustainable based on team Velocity.",
+        "text_pt": "O Scrum Master decide quantas Metas do Produto são sustentáveis com base na Velocidade (Velocity) do time."
+      }
+    ],
+    "correct_options": ["A"],
+    "explanation_en": "Correct: A. According to the Scrum Guide 2020, the Product Goal is the long-term objective for the Scrum Team, and they must fulfill (or abandon) one objective before taking on the next. Why others are wrong: B, C, and D are incorrect because a Scrum Team only ever pursues one Product Goal at a time to maintain focus and strategic alignment.",
+    "explanation_pt": "Correta: A. De acordo com o Scrum Guide 2020, a Meta do Produto (Product Goal) é o objetivo de longo prazo para o Time Scrum, que deve cumprir (ou abandonar) um objetivo antes de assumir o próximo. Por que as outras estão erradas: B, C e D estão incorretas porque um Time Scrum persegue apenas uma Meta do Produto por vez para garantir foco e alinhamento estratégico.",
+    "source_ref": "Scrum Guide 2020 - Commitment: Product Goal"
+  },
+  {
+    "id": "psm1-014",
+    "certification": "psm1",
+    "domain": "managing_products_with_agility",
+    "subtopic": "Flow & Kanban with Scrum",
+    "difficulty": "medium",
+    "type": "single_choice",
+    "required_selections": 1,
+    "question_en": "A Scrum Team decides to apply Kanban flow practices—such as limiting Work in Progress (WIP) and tracking Cycle Time—to improve transparency during their Sprints. How does this affect the Scrum framework?",
+    "question_pt": "Um Time Scrum (Scrum Team) decide aplicar práticas de fluxo do Kanban — como limitar o Trabalho em Progresso (Work in Progress - WIP) e acompanhar o Tempo de Ciclo (Cycle Time) — para melhorar a transparência durante suas Sprints. Como isso afeta o framework Scrum?",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Kanban acts as a complementary practice that enhances flow optimization without replacing any Scrum roles, events, or artifacts.",
+        "text_pt": "O Kanban atua como uma prática complementar que aprimora a otimização do fluxo sem substituir nenhuma responsabilização, evento ou artefato do Scrum."
+      },
+      {
+        "id": "B",
+        "text_en": "Once WIP limits are introduced, Sprints and Sprint Planning become optional.",
+        "text_pt": "Uma vez que limites de WIP são introduzidos, as Sprints e o Planejamento da Sprint (Sprint Planning) tornam-se opcionais."
+      },
+      {
+        "id": "C",
+        "text_en": "The Scrum Master becomes the Flow Manager and assigns work items whenever a column falls below its WIP limit.",
+        "text_pt": "O Scrum Master torna-se o Gerente de Fluxo e atribui itens de trabalho sempre que uma coluna fica abaixo do seu limite de WIP."
+      },
+      {
+        "id": "D",
+        "text_en": "The Product Backlog is replaced by a continuous Kanban board without a Product Goal.",
+        "text_pt": "O Product Backlog é substituído por um quadro Kanban contínuo sem uma Meta do Produto (Product Goal)."
+      }
+    ],
+    "correct_options": ["A"],
+    "explanation_en": "Correct: A. According to the Kanban Guide for Scrum Teams and the Scrum Guide 2020, Scrum is a lightweight framework that can be complemented with flow practices like Kanban to optimize transparency, inspection, and adaptation while keeping all Scrum elements intact. Why others are wrong: B and D are incorrect because removing Sprints, Sprint Planning, or the Product Goal breaks the Scrum framework. C is incorrect because the team remains self-managing and pulls work rather than having a manager assign it.",
+    "explanation_pt": "Correta: A. De acordo com o Kanban Guide for Scrum Teams e o Scrum Guide 2020, o Scrum é um framework leve que pode ser complementado por práticas de fluxo como o Kanban para otimizar transparência, inspeção e adaptação, mantendo todos os elementos do Scrum intactos. Por que as outras estão erradas: B e D estão incorretas porque remover Sprints, Sprint Planning ou o Product Goal descaracteriza o Scrum. C está incorreta porque o time permanece autogerenciável e puxa o trabalho em vez de recebê-lo por atribuição.",
+    "source_ref": "Kanban Guide for Scrum Teams & Scrum Guide 2020"
+  },
+  {
+    "id": "psm1-015",
+    "certification": "psm1",
+    "domain": "scaling_and_nexus",
+    "subtopic": "Multiple Scrum Teams",
+    "difficulty": "hard",
+    "type": "single_choice",
+    "required_selections": 1,
+    "question_en": "Four Scrum Teams are working together on a single integrated software product, drawing work from one shared Product Backlog. What does the Scrum Guide require regarding their Definition of Done?",
+    "question_pt": "Quatro Times Scrum (Scrum Teams) estão trabalhando juntos em um único produto de software integrado, puxando trabalho de um único Product Backlog compartilhado. O que o Scrum Guide exige em relação à Definição de Pronto (Definition of Done)?",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "All four Scrum Teams must mutually define and comply with the same Definition of Done for the integrated Increment.",
+        "text_pt": "Todos os quatro Times Scrum devem definir mutuamente e cumprir a mesma Definição de Pronto (Definition of Done) para o Incremento (Increment) integrado."
+      },
+      {
+        "id": "B",
+        "text_en": "Each Scrum Team should maintain an independent Definition of Done tailored to its own component speed.",
+        "text_pt": "Cada Time Scrum deve manter uma Definição de Pronto (Definition of Done) independente, adaptada à velocidade do seu próprio componente."
+      },
+      {
+        "id": "C",
+        "text_en": "A separate Integration Team defines the Definition of Done and merges all teams' code during a Hardening Sprint.",
+        "text_pt": "Um Time de Integração separado define a Definição de Pronto e integra o código de todos os times durante uma Sprint de Estabilização (Hardening Sprint)."
+      },
+      {
+        "id": "D",
+        "text_en": "Each Scrum Team must also maintain its own separate Product Backlog to avoid cross-team dependencies.",
+        "text_pt": "Cada Time Scrum também deve manter seu próprio Product Backlog separado para evitar dependências entre times."
+      }
+    ],
+    "correct_options": ["A"],
+    "explanation_en": "Correct: A. The Scrum Guide 2020 explicitly states that if there are multiple Scrum Teams working together on a product, they must mutually define and comply with the same Definition of Done. Why others are wrong: B is incorrect because conflicting Definitions of Done prevent creating a cohesive, usable Increment. C is incorrect because Scrum does not use Hardening Sprints or external integration teams to postpone integration. D is incorrect because multiple Scrum Teams working on the same product share a single Product Backlog and a single Product Owner.",
+    "explanation_pt": "Correta: A. O Scrum Guide 2020 afirma explicitamente que, se houver múltiplos Times Scrum trabalhando juntos em um produto, eles devem definir mutuamente e cumprir a mesma Definição de Pronto (Definition of Done). Por que as outras estão erradas: B está incorreta porque Definições de Pronto conflitantes impedem a criação de um Incremento coeso e utilizável. C está incorreta porque o Scrum não utiliza Sprints de estabilização (Hardening Sprints) para adiar a integração. D está incorreta porque múltiplos Times Scrum no mesmo produto compartilham um único Product Backlog e um único Product Owner.",
+    "source_ref": "Scrum Guide 2020 - Commitment: Definition of Done & Nexus Guide"
+  }
+]
